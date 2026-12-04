@@ -62,7 +62,7 @@ def validate_entry(entry: dict) -> None:
     validate_https_url("package.repo", entry.get("repo"))
     validate_https_url("package.author.url", author.get("url"))
 
-    for optional_url in ("documentationUrl", "changelogUrl", "licensesUrl"):
+    for optional_url in ("documentationUrl", "changelogUrl", "licensesUrl", "iconUrl"):
         if optional_url in entry and entry[optional_url] is not None:
             validate_https_url(f"package.{optional_url}", entry[optional_url])
 

@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- VCC / ALCOM Repository Slate Badge -->
+  <polygon points="44,16 468,16 496,44 496,468 468,496 44,496 16,468 16,44" fill="#111722" stroke="#28354D" stroke-width="8" />
+  <!-- Isometric 3-facet Unity/VPM Package Cube -->
+  <!-- Top diamond face -->
+  <polygon points="256,92 416,182 256,272 96,182" fill="#38BDF8" />
+  <!-- Left face -->
+  <polygon points="96,182 256,272 256,432 96,342" fill="#2563EB" />
+  <!-- Right face -->
+  <polygon points="416,182 256,272 256,432 416,342" fill="#1D4ED8" />
+  <!-- Crisp THE_cattail golden cattail-reed & moon seal on top/front -->
+  <polygon points="256,136 324,175 256,214 188,175" fill="#111722" />
+  <polygon points="256,154 292,175 256,196 220,175" fill="#FBBF24" />
+  <!-- Package seam highlights -->
+  <polyline points="96,182 256,272 416,182" fill="none" stroke="#E0F2FE" stroke-width="8" stroke-linejoin="round" />
+  <line x1="256" y1="272" x2="256" y2="432" stroke="#93C5FD" stroke-width="8" />
+</svg>
